@@ -1,0 +1,46 @@
+# --- game files / assets (never commit: copyright + large) ---
+DELTARUNE/
+DELTARUNE.rar
+DELTARUNE_english/
+chapter*_windows/
+exported_data/
+exported_sprites/
+ch*db/
+汉化工程/
+*.win
+*.win.*bak
+*.mp4
+*.gif
+
+# --- runtime state & recordings ---
+game_harness/runtime/
+game_harness/runs/
+dodge_model/data/
+dodge_model/out_smoke/
+*.jsonl
+*.log
+
+# --- python ---
+__pycache__/
+*.py[cod]
+.venv*/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# --- secrets / local config ---
+.env
+*.local
+ui_config.json
+*.credentials*
+*.pem
+id_rsa*
+id_ed25519*
+
+# --- misc ---
+.DS_Store
+Thumbs.db
+*.zip
+*.part

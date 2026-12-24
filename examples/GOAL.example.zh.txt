@@ -1,0 +1,8 @@
+# Example --goal prompt used in the recorded run (Chinese; the harness also works in English).
+
+你在玩 DELTARUNE 第一章（中文 UI）。当前在平原起点一带（room_field_start → room_field_forest → room_field1，正在向东走）：Kris 一行从 Δ 大门前的存档点出发，目标进入 Card Castle（扑克城堡）/ 大棋盘（Great Board）并推进第一章。存档只存 Slot 2（可覆盖），绝不碰 Slot 1 和 Slot 3。
+地面信息：extra.room 是游戏本体桥接给你的精确数据（房间名、plot、玩家世界坐标、存档点/门/可交互物坐标）；go_to 用 {"type":"go_to","target":"door"}（或 obj_doorA / save / npc 关键词，或物体名）可去任意物体（哪怕在屏幕外、房间很大也没问题）；用 x/y（当前截图 0-1 坐标）可去屏幕上的任意点；go_to 走真实可走栅格。结果见 go_to_result（arrived / dialogue / choice / battle / scene_changed / stuck / no_path / timeout）；stuck/no_path 时换 hold 或换目标点。存档星是实体会挡路。
+战斗优先用高层战斗意图（actions 里 {"type":"battle","actor":"kris|ralsei","command":"fight|act|magic|item|mercy|defend","target":"...","action":"..."}，每角色一条、按回合顺序）：fight/defend/mercy 自动执行；ACT 三层（指令+目标对象+具体行动）；TP 不足的施法判无效；被拒原因见 battle_errors/memory；act/magic/item 校验通过后仍需原始按键完成。
+定时发光砖谜题（extra.puzzle.name=glow_tiles 且没有 solved_by_harness=true）：只输出一条 {"type":"puzzle","command":"glow_tiles"}；solved_by_harness=true 就直接走路。
+普通对话/告示：长对话直接 {"type":"dialogue"} 一次推完（不含选项；要读告示可先自己 enter 看第一页）；真正出现红心选项（choice_prompt）时自己看图用 left/right + enter 选。
+可用按键：方向键、enter、x、z、c、shift、tab、backspace、space、esc、字母；未知按键会被拒绝并出现在 action_errors。不要自己躲弹幕。每步 memory_update 只写一行：位置、血量/TP、下一步计划（不复述规则）。只有真正通关/进入 Card Castle 或遇到确实无法继续的阻塞时才把 done 设为 true，否则一直继续玩下去。

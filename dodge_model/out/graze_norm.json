@@ -1,0 +1,168 @@
+{
+  "obs_mean": [
+    0.08111941814422607,
+    0.00039775812183506787,
+    0.005923275835812092,
+    0.0053009348921477795,
+    -1.0315568399477115e-09,
+    -1.6504909439163384e-08
+  ],
+  "obs_std": [
+    0.27302098274230957,
+    0.04615594819188118,
+    0.0312756672501564,
+    0.05124673247337341,
+    0.5771941542625427,
+    0.5771941542625427
+  ],
+  "arch": {
+    "in_ch": 6,
+    "channels": [
+      32,
+      48,
+      64,
+      64
+    ],
+    "pool_after": [
+      1,
+      3
+    ],
+    "feat_dim": 8,
+    "hidden": 160,
+    "hidden2": 80,
+    "n_actions": 9
+  },
+  "action_names": [
+    "stay",
+    "left",
+    "right",
+    "up",
+    "down",
+    "left+up",
+    "right+up",
+    "left+down",
+    "right+down"
+  ],
+  "obs_shape": [
+    6,
+    43,
+    43
+  ],
+  "meta": {
+    "obs_shape": [
+      6,
+      43,
+      43
+    ],
+    "action_names": [
+      "stay",
+      "left",
+      "right",
+      "up",
+      "down",
+      "left+up",
+      "right+up",
+      "left+down",
+      "right+down"
+    ],
+    "params": 115882,
+    "arch": {
+      "in_ch": 6,
+      "channels": [
+        32,
+        48,
+        64,
+        64
+      ],
+      "pool_after": [
+        1,
+        3
+      ],
+      "feat_dim": 8,
+      "hidden": 160,
+      "hidden2": 80,
+      "n_actions": 9
+    },
+    "seed": 1,
+    "obs_mean": [
+      0.08111941814422607,
+      0.00039775812183506787,
+      0.005923275835812092,
+      0.0053009348921477795,
+      -1.0315568399477115e-09,
+      -1.6504909439163384e-08
+    ],
+    "obs_std": [
+      0.27302098274230957,
+      0.04615594819188118,
+      0.0312756672501564,
+      0.05124673247337341,
+      0.5771941542625427,
+      0.5771941542625427
+    ],
+    "torch": "2.7.0+cu128",
+    "device": "cuda",
+    "train_patterns": [
+      "horizontal_wall",
+      "corner_spread",
+      "ring_burst",
+      "checker_sweep",
+      "homing",
+      "vertical_columns",
+      "bouncers",
+      "mixed",
+      "rabbick",
+      "clubs",
+      "bloxer",
+      "susie",
+      "hathy"
+    ],
+    "holdout": [
+      "spiral",
+      "scythe"
+    ],
+    "stage": "final:rl2_best",
+    "warm_start": "dodge_model\\out\\policy_graze_rl_best.pt",
+    "graze": "obj_grazebox/scr_tensionheal, 50x50 heart mask",
+    "obs_format": "dodge_model.env (6,43,43)",
+    "iteration": 32,
+    "select_survival": 0.5757575757575758,
+    "select_graze_tp": 85.68535353535351,
+    "score": 0.6014631818181818,
+    "chosen": "rl2_best",
+    "candidate_sources": {
+      "bc": "dodge_model\\out\\policy_graze_bc.pt",
+      "dagger": "dodge_model\\out\\policy_graze_dagger.pt",
+      "rl1_best": "dodge_model\\out\\policy_graze_rl_best.pt",
+      "rl1_last": "dodge_model\\out\\policy_graze_rl_last.pt",
+      "rl2_best": "dodge_model\\out\\rl2\\policy_graze_rl_best.pt",
+      "rl2_last": "dodge_model\\out\\rl2\\policy_graze_rl_last.pt",
+      "old_policy": "dodge_model\\out\\policy.pt"
+    },
+    "train_select_seeds": [
+      200,
+      201,
+      202
+    ],
+    "train_select_survival": 0.7692307692307693,
+    "train_select_graze_tp": 158.72435897435898,
+    "holdout_patterns": [
+      "spiral",
+      "scythe"
+    ],
+    "holdout_seeds": [
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109
+    ],
+    "holdout_survival": 0.8,
+    "holdout_graze_tp": 69.3625
+  }
+}
