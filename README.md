@@ -81,6 +81,7 @@ dodge_model/                    dodge-policy training/eval/inference code + weig
   out/policy_graze.pt           115,882-param policy (torch)
   out/policy_npz.npz etc.       numpy fallbacks / old checkpoints
 docs/ARCHITECTURE.md            how the pieces fit together
+docs/DEVLOG.md                  development log: what was added/changed and which bugs were fixed (2026-12-21 → 12-24)
 docs/BRIDGE.md                  build the bridge `data.win` + runtime file format
 examples/GOAL.example.zh.txt    the --goal prompt used in the recorded run
 ```

@@ -69,6 +69,7 @@ dodge_model/                    躲避策略训练/评估/推理代码 + 权重�
   out/policy_graze.pt           115,882 参数策略（torch）
   out/policy_npz.npz 等        numpy 回退 / 旧检查点
 docs/ARCHITECTURE.md            各模块如何协作
+docs/DEVLOG.md                  开发日志：新增/修改了哪些文件、修了哪些 bug（2026-12-21 → 12-24）
 docs/BRIDGE.md                  构建 bridge data.win + runtime 文件格式
 examples/GOAL.example.zh.txt    实跑时用的 --goal 提示词
 ```
